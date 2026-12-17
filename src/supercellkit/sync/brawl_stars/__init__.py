@@ -1,0 +1,1 @@
+"""Synchronous Brawl Stars client."""

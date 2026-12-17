@@ -1,0 +1,1 @@
+"""Synchronous Clash Royale client."""

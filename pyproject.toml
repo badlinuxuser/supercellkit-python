@@ -1,13 +1,15 @@
 [project]
 name = "supercellkit-python"
 version = "0.1.0"
-description = ""
+description = "Asynchronous Python SDK for the Clash Royale, Brawl Stars and Clash of Clans APIs"
 authors = [
     {name = "ifuckingjoke",email = "258427923+ifuckingjoke@users.noreply.github.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "aiohttp>=3.9",
+    "pydantic>=2.0",
 ]
 
 [tool.poetry]
