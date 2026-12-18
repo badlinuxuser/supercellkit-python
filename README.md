@@ -1,5 +1,10 @@
 # supercellkit
 
+[![PyPI version](https://img.shields.io/pypi/v/supercellkit-python.svg)](https://pypi.org/project/supercellkit-python/)
+[![Python versions](https://img.shields.io/pypi/pyversions/supercellkit-python.svg)](https://pypi.org/project/supercellkit-python/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Downloads](https://img.shields.io/pypi/dm/supercellkit-python.svg)](https://pypi.org/project/supercellkit-python/)
+
 Asynchronous and synchronous Python SDK for the official **Clash Royale**,
 **Brawl Stars** and **Clash of Clans** APIs.
 
@@ -304,8 +309,8 @@ The top-level package exposes `__title__`, `__version__`, `__author__`,
 ## Development
 
 ```bash
-git clone https://github.com/ifuckingjoke/supercellkit.git
-cd supercellkit
+git clone https://github.com/badlinuxuser/supercellkit-python.git
+cd supercellkit-python
 python -m venv .venv
 source .venv/bin/activate
 pip install -e .
