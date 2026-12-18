@@ -45,7 +45,3 @@ def normalize_tag(tag: str) -> str:
         )
 
     return "%23" + value
-
-
-#: Backwards-compatible private alias used by older code.
-_tags = normalize_tag

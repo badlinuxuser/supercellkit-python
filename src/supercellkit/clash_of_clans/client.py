@@ -827,3 +827,7 @@ class ClashOfClansClient(_BaseSupercellClient):
             params=params,
             model=models.LabelList,
         )
+
+
+#: Backwards-compatible alias for the originally misspelled class name.
+ClashofClansClient = ClashOfClansClient
